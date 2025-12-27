@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1766846310493",
+    "name": "Vikas",
+    "email": "vikas@example.com",
+    "subject": "Test",
+    "message": "Hello from curl",
+    "date": "2025-12-27T14:38:30.493Z"
+  },
+  {
+    "id": "1766846752053",
+    "name": "vinuth",
+    "email": "viknuth@gmail.com",
+    "subject": "123",
+    "message": "hey buddy",
+    "date": "2025-12-27T14:45:52.053Z"
+  },
+  {
+    "id": "1766846787242",
+    "name": "vikith",
+    "email": "vikith123@gmail.com",
+    "subject": "heyy",
+    "message": "hey how ",
+    "date": "2025-12-27T14:46:27.242Z"
+  },
+  {
+    "id": "1766848307110",
+    "name": "sujan",
+    "email": "sujan123@gmail.com",
+    "subject": "hey",
+    "message": "heyyyy\n",
+    "date": "2025-12-27T15:11:47.110Z",
+    "ip": "::1"
+  }
+]
